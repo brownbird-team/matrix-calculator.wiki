@@ -12,17 +12,19 @@ ostale ljude koji se bave matematikom, fizikom ili programiranjem jer im omoguć
 lako izračunavanje matematičkih operacija nad matricama.
 
 ## 2. Matematički model
-Upis koliko god matrica želimo.
-Funkcije koje se mogu obrađivati na upisanim matricama:
+Korisnik matrix kalkulatora ima mogućnost upisivanje matrica koliko mu ih je potrebno.
+Kalkulator sadrži funkcije koje korisniku omogućuju matematičko izračunavanje nad upisanim matricama.
+Funkcije koje kalkulator može izvršavati nad matricama:
+
 1.  **zbrajanje**
 2.  **oduzimanje**
 3.  **množenje**
 
-Tokom računskih operacija također možemo **transponirati** matricu koju želimo.
+Tijekom računskih operacija nad matricama, korisnik također može **transponirati** matricu koju želi.
 
-**Analiza matrica** je provjera koja je matrica vrste.
+**Analiza matrica** je provjera koje je matrica vrste.
 
-Analiziramo da li je matrica:
+Analiziramo je li matrica:
 * Kvadratna
 * Nul
 * Jedinična
