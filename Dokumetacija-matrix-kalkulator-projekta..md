@@ -4,7 +4,7 @@
 ## 1. Opis problema
 Napraviti program koji će obrađivati računske operacije s matricama.
 
-## # 2. Matematički model
+## 2. Matematički model
 Upis koliko god matrica želimo.
 Funkcije koje se mogu obrađivati na upisanim matricama:
 1.  **zbrajanje**
