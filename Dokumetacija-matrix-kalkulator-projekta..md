@@ -14,6 +14,7 @@ Funkcije koje se mogu obrađivati na upisanim matricama:
 Tokom računskih operacija također možemo **transponirati** matricu koju želimo.
 
 **Analiza matrica** je provjera koja je matrica vrste.
+
 Analiziramo da li je matrica:
 * Kvadratna
 * Nul matrica
