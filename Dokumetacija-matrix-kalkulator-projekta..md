@@ -11,7 +11,7 @@ Funkcije koje se mogu obrađivati na upisanim matricama:
 2.  **oduzimanje**
 3.  **množenje**
 
-Tokom računskih operacija također možemo **transponirati **matricu koju želimo.
+Tokom računskih operacija također možemo **transponirati** matricu koju želimo.
 
 **Analiza matrica** je provjera koja je matrica vrste.
 Analiziramo da li je matrica:
