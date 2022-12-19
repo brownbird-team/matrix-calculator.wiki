@@ -16,9 +16,9 @@ Korisnik matrix kalkulatora ima mogućnost upisivanje matrica koliko mu ih je po
 Kalkulator sadrži funkcije koje korisniku omogućuju matematičko izračunavanje nad upisanim matricama.
 Funkcije koje kalkulator može izvršavati nad matricama:
 
-1.  **zbrajanje**
-2.  **oduzimanje**
-3.  **množenje**
+1.  **Zbrajanje**
+2.  **Oduzimanje**
+3.  **Množenje**
 
 Tijekom računskih operacija nad matricama, korisnik također može **transponirati** matricu koju želi.
 
