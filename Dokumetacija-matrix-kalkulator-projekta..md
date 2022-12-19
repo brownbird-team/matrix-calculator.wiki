@@ -25,3 +25,7 @@ Analiziramo da li je matrica:
 * Simetrična
 * Antisimetrična
 * Ortogonalna
+
+## 3. Programski kod
+Program je napisan u C++.
+
