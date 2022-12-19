@@ -17,8 +17,8 @@ Tokom računskih operacija također možemo **transponirati** matricu koju želi
 
 Analiziramo da li je matrica:
 * Kvadratna
-* Nul matrica
-* Jedinična matrica
+* Nul
+* Jedinična
 * Gornje trokutasta
 * Donje trokutasta
 * Dijagonalna
