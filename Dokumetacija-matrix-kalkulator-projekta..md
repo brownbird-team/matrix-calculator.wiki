@@ -1,7 +1,7 @@
 # Dobrodošli na matrix-kalkulator dokumentaciju!
 
 
-## # 1. Opis problema
+## 1. Opis problema
 Napraviti program koji će obrađivati računske operacije s matricama.
 
 ## # 2. Matematički model
