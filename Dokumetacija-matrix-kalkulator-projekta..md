@@ -39,4 +39,5 @@ Analiziramo je li matrica:
 Matrix kalkulator napisan je u C++. Popularan je zbog svoje brzine i fleksibilnosti,
 što ga čini vrlo pogodnim za različite projekte, kao što je projekt matrix kalkulator.
 Program je lako je prenosiv s jednog računala na drugi zbog svoje sposobnosti da se koristi na različitim platformama.
-
+## 4. Upute za upotrebu
+**Upute za korisnika**
