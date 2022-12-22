@@ -39,5 +39,36 @@ Analiziramo je li matrica:
 Matrix kalkulator napisan je u C++. Popularan je zbog svoje brzine i fleksibilnosti,
 što ga čini vrlo pogodnim za različite projekte, kao što je projekt matrix kalkulator.
 Program je lako je prenosiv s jednog računala na drugi zbog svoje sposobnosti da se koristi na različitim platformama.
-## 4. Upute za upotrebu
-**Upute za korisnika**
+## 4.1. Upute za korisnika
+Lista podržanih komandi:
+- help                    
+> -- ispit ove poruke <br>
+- set <ime varijable>     
+> -- definira ime varijable <br>
+> -- traži od korisnika tip varijable broj/matrica <br><br>
+>    **Primjer unosa vrijednosti za jediničnu matricu reda** <br>
+> set I <br>
+> matrix <br>
+> {{1,0,0},{0,1,0},{0,0,1}} <br>
+- del <ime varijable> 
+> briše definiranu varijablu <br>
+**Primjer brisanja matrica I** <br>
+> del I    
+>-- delete variable of given name
+- variables           
+> -- ispisuje imena svih varijabli i njihov tip
+- print <variable>    
+> --ispisuje vrijednost neke varijable
+- analyze <variable>
+> --provjerava je li matrica Kvadratna nul, jedinična, gornje trokutasta, donje trokutasta, dijagonalna, simetrična, antisimetrična, ortogonalna
+- calc <expression>   
+>-- računa upisan izraz
+- result
+-- prikazuje rezultat računa zadnjeg izraza
+- save <ime varijable> 
+>-- sprema rezultat zadnjeg izraza u neku varijablu
+- save <iz> <u>    
+>-- prenosi vrijednosti iz jedne varijable u drugu
+- exit                
+>-- izlazi iz programa
+
