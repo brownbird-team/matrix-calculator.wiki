@@ -1,0 +1,3 @@
+Matrix kalkulator napisan je u C++ programskom jeziku. Koji je Popularan zbog svoje brzine i fleksibilnosti, što ga čini vrlo pogodnim za različite projekte, kao što je projekt matrix kalkulator. Program je lako je prenosiv s jednog računala na drugi zbog sposobnosti jezika da se koristi na različitim platformama.
+
+Teoretski kod matrix kalkulatora mogao bi se koristiti i u drugim projektima. Klase **matrix** i **parser** koje su definirane u header datotekama `include/matrix.hpp` i `include/parser.hpp`, konstruirane su na način da mogu poslužiti kao library za računanje s matricama. Nažalost s obzirom na vremenski rok koji smo imali za dovršavanje projekta nismo našli vremena da napišemo detaljniju dokumentaciju za njihovo korištenje.
