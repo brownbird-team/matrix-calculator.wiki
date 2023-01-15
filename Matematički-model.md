@@ -20,4 +20,4 @@ Analiziramo je li matrica:
 * Antisimetrična
 * Ortogonalna
 
-Korištenje svake od navedenih i svih ostalih funkcija detaljno pojašnjeno je na stranici **Korisničko uputstvo**
+Korištenje svake od navedenih i svih ostalih funkcija detaljno je pojašnjeno na stranici **Korisničko uputstvo**
