@@ -96,7 +96,7 @@ Ispisuje rezultat i tip rezultata posljednje matematičke operacije koja je izvr
 ### saveres \<ime\>
 Pohranjuje rezultat posljednje matematičke operacije u varijablu danog imena.
 
-### save \<ime_izvora\> \<ime_odredišta\>
+### save \<izvor\> \<odredište\>
 Pohranjuje vrijednost varijable čije je ime dano kao prvi argument, u varijablu čije je ime dano kao drugi argument. Ako je izvorišna varijabla nedefinirana, odnosno ne postoji, tada će odredišna varijabla također postati nedefinirana, odnosno ponašat će se kao da ne postoji.
 
 Primjer pohrane vrijednosti nepostojeće varijable u postojeću:
